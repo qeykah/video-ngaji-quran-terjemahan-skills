@@ -1,0 +1,3 @@
+nomor_surah,nama_surah,nomor_ayat,teks_arab,terjemahan_indonesia,waktu_mulai,waktu_selesai,sumber_teks,sumber_terjemahan,status_qc
+55,Ar-Rahman,1,[salin teks Arab persis dari sumber resmi],[salin terjemahan resmi apa adanya],00:00,00:05,[nama sumber],[nama sumber dan edisi],belum diperiksa
+55,Ar-Rahman,2,[salin teks Arab persis dari sumber resmi],[salin terjemahan resmi apa adanya],00:05,00:10,[nama sumber],[nama sumber dan edisi],belum diperiksa
