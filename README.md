@@ -78,3 +78,11 @@ lalu isi `template/tabel-ayat.csv` sebelum mengedit video.
 Ini panduan kerja, bukan jaminan video lolos kebijakan platform, bukan
 jaminan viral, dan bukan fatwa. Ketepatan ayat dan terjemahan tetap
 wajib diperiksa manusia dari mushaf atau sumber resmi sebelum tayang.
+
+## Pendukung animasi visual dan produksi video 3D
+
+Repo ini sekarang punya `panduan/pendukung-animasi-visual-3d.md`.
+Panduan itu adaptasi metode anime.js dan react-spring dan PixiJS dan p5.js dan D3 untuk latar tenang dan teks ayat yang tetap khusyuk terbaca.
+Panduan membantu agent memilih library untuk gerakan halus dan partikel dan simulasi dan visual data dan lapisan kedalaman pseudo 3D.
+Kode repo asing tidak dijalankan dan tidak disalin.
+Lisensi tiap library wajib dicek ulang sebelum dipakai.

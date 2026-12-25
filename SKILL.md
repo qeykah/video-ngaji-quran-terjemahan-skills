@@ -115,3 +115,13 @@ Jangan bilang terunggah bila baru dirender.
 - Dilarang memakai audio qari, musik, gambar, atau font tanpa hak jelas.
 - Dilarang menampilkan gambar yang tidak pantas bersama ayat Quran.
 - Dilarang mengunggah, deploy, atau membayar tanpa persetujuan pemilik.
+
+## Pendukung animasi visual dan produksi video 3D
+
+Baca `panduan/pendukung-animasi-visual-3d.md` bila tugas butuh gerakan halus atau partikel atau lapisan kedalaman pseudo 3D atau simulasi atau visual data.
+Fokus repo ini adalah latar tenang dan teks ayat yang tetap khusyuk terbaca.
+Urutan pilihan awalnya adalah PixiJS dan anime.js dengan gerak sangat hemat.
+Kelima library pendukungnya adalah anime.js dan react-spring dan PixiJS dan p5.js dan D3.
+Library itu bukan mesin model 3D sejati dan agent wajib jujur soal batas pseudo 3D.
+Jangan menjalankan atau menyalin kode repo asing dan cek lisensi sebelum memakai library.
+Teks Arab dan terjemahan tidak boleh digerakkan berlebihan dipotong atau ditimpa partikel. Kekhusyukan dan keterbacaan mengalahkan efek.
